@@ -1,14 +1,26 @@
-Peruskäyttöjärjestelmän asennus Debian 10.2
+# Peruskäyttöjärjestelmän asennus Debian 10.2
 
-Host: postgresql
-Network: firma.intra
-root password: Q2werty
-Käyttäjän nimi: Matti Piiroinen
-Käyttäjätunnus: mattip
-Salasana: Q2werty
-Työpöytäympäristö: Gnome
+| Asetus | Arvo |
+|---!---|
+| Host name | postgres |
+| Network | firma.intra |
+| Super User | root |
+| Super User password | Q2werty |
+| User name | Matti Piiroinen |
+| User password | mattip |
+| Password | Q2werty |
+| Desktop enviroment | KDE Plasma |
 
-VMWare tools
-Open VM tools asennus
-apt-get update
-apt-get install open-vm-tools
+## VMWare tools
+VMWare- tools asennus ei onnistu 10.2 versioon puuttuvien kirjastojen takia. Tästä syystä asennettiin Open VM Tools.
+...
+`apt-get update`
+`apt-get install open-vm-tools`
+...
+## FDB PostgreSQL
+Koneeseen asennettiin PostgreSQL versio  11 jakelun virallisesta repositoriosta.
+...
+`apt-get update`
+`apt-get install postgresql-11`
+...
+

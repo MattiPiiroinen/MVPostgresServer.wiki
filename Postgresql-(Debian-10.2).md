@@ -24,7 +24,7 @@ Koneeseen asennettiin PostgreSQL versio  11 jakelun virallisesta repositoriosta.
 ...
 
 ## Pääkäyttäjän määrittäminen
-Asennus ei luo pääkäyttäjälle salasanaa. 
+Asennus ei luo pääkäyttäjälle ('postgres') salasanaa. 
 `su`
 `su - postgres`
 `sudo su - postgres`

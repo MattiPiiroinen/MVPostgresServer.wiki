@@ -54,12 +54,3 @@ deb http://apt.postgresql.org/pub/repos/apt/ buster-pgdg main
 ...
 user email: postgres@localhost
 aseta toivottu salasana (Q2werty)
-
-
-
-
-
-
-
-
-

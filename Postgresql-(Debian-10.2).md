@@ -1,5 +1,7 @@
 # Peruskäyttöjärjestelmän asennus Debian 10.2
 
+***
+
 Host name: postgres 
 Network: firma.intra 
 Super User: root 
@@ -28,25 +30,25 @@ Asennus ei luo pääkäyttäjälle salasanaa.
 `su - postgres`
 `sudo su - postgres`
 `psql -c "alter user postgres with password 'Q2werty'"`
-Alter
+ Alter
 
 
-Haetaan sertifikkaatti avain:
+## Haetaan sertifikkaatti avain:
 su
 apt-get install curl ca-certificate gnupg
 curl https://www.postgresql.org/media/keys/ACCC4CF8.asc | apt-key add -
 
-Lisäyksen jälkeen muokataan pgdg.list - tiedostoa komenolla:
+## Lisäyksen jälkeen muokataan pgdg.list - tiedostoa komenolla:
 ...
 nano /etc/apt/sources.list./pgdg.list
 ...
-Tiedostoon lisätään rivi:
+## Tiedostoon lisätään rivi:
 ...
 deb http://apt.postgresql.org/pub/repos/apt/ buster-pgdg main
 ...
-Tiedosto suljetaan ja tallennetaan
+## Tiedosto suljetaan ja tallennetaan
 ...
-Päivitä APT- cache paketit ja asenna pgAdmin 4 -paketti
+## Päivitä APT- cache paketit ja asenna pgAdmin 4 -paketti
 ...
 `apt-get update`
 `# apt-get install pgadmin4  pgadmin4-apache2`

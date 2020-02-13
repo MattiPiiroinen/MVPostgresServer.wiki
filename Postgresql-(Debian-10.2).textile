@@ -1,7 +1,6 @@
 # Peruskäyttöjärjestelmän asennus Debian 10.2
 
 ***
-
 Host name: postgres 
 Network: firma.intra 
 Super User: root 

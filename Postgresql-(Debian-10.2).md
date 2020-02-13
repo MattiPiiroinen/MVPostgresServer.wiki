@@ -24,3 +24,6 @@ Koneeseen asennettiin PostgreSQL versio  11 jakelun virallisesta repositoriosta.
 `apt-get install postgresql-11`
 ...
 
+## Postgres salananvaihto komentoriviltä, joka jäänyt tyhjäksi käsiasennuksen johdosta.
+
+

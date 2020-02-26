@@ -54,3 +54,20 @@ deb http://apt.postgresql.org/pub/repos/apt/ buster-pgdg main
 ...
 user email: postgres@localhost
 aseta toivottu salasana (Q2werty)
+
+# Asennettiin Webmin hallintatyökalu
+APT asennus ohje: http://www.webmin.com/deb.html
+`Su` (Super user oikeudet)
+`cd /etc/apt/sources.list` (Mene hakemistoon jossa sources.list tiedosta)
+## # Avattiin tiedosto nano editorilla:
+`nano sources.list`
+## # Lisätään rivi ja tallennettiin:
+`deb https://download.webmin.com/download/repository sarge contrib`
+## ### Haettiin ja asennettin GPG- avain
+cd /root
+`wget https://download.webmin.com/jcameron-key.asc`
+`apt-key add jcameron-key.asc`
+## Ajettiin komennot:
+`apt-get install apt-transport-https`
+`apt-get update`
+`apt-get install webmin`

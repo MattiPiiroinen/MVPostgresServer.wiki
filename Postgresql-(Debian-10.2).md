@@ -55,7 +55,7 @@ deb http://apt.postgresql.org/pub/repos/apt/ buster-pgdg main
 user email: postgres@localhost
 aseta toivottu salasana (Q2werty)
 
-## Asennettiin Webmin hallintatyökalu (### Ohjelma kuuntelee TCP-portti 10000 ja liikenne tapahtuu HTTPS-protokollalla)
+## Asennettiin Webmin hallintatyökalu (Ohjelma kuuntelee TCP-portti 10000 ja liikenne tapahtuu HTTPS-protokollalla)
 APT asennus ohje: http://www.webmin.com/deb.html
 `Su` (Super user oikeudet)
 `cd /etc/apt/sources.list` (Mene hakemistoon jossa sources.list tiedosta)

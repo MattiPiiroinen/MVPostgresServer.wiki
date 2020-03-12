@@ -33,6 +33,11 @@ Yhteydet paikalliseen lähiverkkoon on sallittu lisäämällä "pg.hba.conf" - t
 `# Allow local area network connections to all datebases`
 ``host   all   all   192.168.222.0/24   md5``
 
+Palvelimen varsinainen verkkokortti otetaan käyttöön /etc/postgresql/11/main/postgresql.conf -tiedostosta. Jakelun versiossa ainoastaan loopback - osoite käytössä. Tiedostoon lisättän rivi CONNECTIONS AND AUTHENTICATION , jolla palvelin saadaan kuuntelemaan kaikki verkkokortteja. (webadmin (https://postgres.firma.intra:10000/) valikosta (others) filemanager   /etc/postgresql/11/main
+...
+`listen_addresses = '*'`
+...
+
 
 ## Pääkäyttäjän määrittäminen
 Asennus ei luo pääkäyttäjälle ('postgres') salasanaa. 
@@ -87,4 +92,5 @@ cd /root
 ## Paikkatietojenkyselyn ja funktioiden käyttö edellyttää PostGIs-laajennuksen asentamista.
 apt-get update
 apt install postgis postgresql-11-postgis-2.5
+
 

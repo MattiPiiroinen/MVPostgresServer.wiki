@@ -71,3 +71,8 @@ cd /root
 `apt-get install apt-transport-https`
 `apt-get update`
 `apt-get install webmin`
+
+# PostGis paikkatietolaajennus
+## Paikkatietojenkyselyn ja funktioiden käyttö edellyttää PostGIs-laajennuksen asentamista.
+apt-get update
+apt install postgis postgresql11-postgis-2.5

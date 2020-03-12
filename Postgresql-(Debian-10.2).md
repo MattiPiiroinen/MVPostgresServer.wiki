@@ -25,6 +25,12 @@ Koneeseen asennettiin PostgreSQL versio  11 jakelun virallisesta repositoriosta.
 
 ## Asennushakemisto
 Tietokantapalvelimen asennushakemisto on "usr/share/postgresql"
+Asetusten hakemista on etc/postgres
+
+Yhteydet paikalliseen lähiverkkoon on sallittu lisäämällä "pg.hba.conf" - tiedostoon seuraavat rivit:
+
+# Allow local area network connections to all datebases
+host	all all 192.168.222.0/24 md5
 
 
 ## Pääkäyttäjän määrittäminen
@@ -81,4 +87,3 @@ cd /root
 apt-get update
 apt install postgis postgresql-11-postgis-2.5
 
-# Asennus hakemisto

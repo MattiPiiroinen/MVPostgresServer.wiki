@@ -24,13 +24,13 @@ Koneeseen asennettiin PostgreSQL versio  11 jakelun virallisesta repositoriosta.
 ...
 
 ## Asennushakemisto
-Tietokantapalvelimen asennushakemisto on "usr/share/postgresql"
-Asetusten hakemista on etc/postgres
+Tietokantapalvelimen asennushakemisto on `"usr/share/postgresql"`
+Asetusten hakemista on `/etc/postgresql/11/main/`
 
 ## Yhteydet paikalliseen lähiverkkoon on sallittu lisäämällä "pg.hba.conf" - tiedostoon seuraavat rivit:
 
 ## Allow local area network connections to all datebases
-`host all all 192.168.222.0/24 md5`
+`host   all   all   192.168.222.0/24   md5`
 
 
 ## Pääkäyttäjän määrittäminen

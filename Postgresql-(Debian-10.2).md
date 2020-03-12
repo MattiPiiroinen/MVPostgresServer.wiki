@@ -23,6 +23,10 @@ Koneeseen asennettiin PostgreSQL versio  11 jakelun virallisesta repositoriosta.
 `apt-get install postgresql-11`
 ...
 
+## Asennushakemisto
+Tietokantapalvelimen asennushakemisto on "usr/share/postgresql"
+
+
 ## Pääkäyttäjän määrittäminen
 Asennus ei luo pääkäyttäjälle ('postgres') salasanaa. 
 `su`
@@ -75,4 +79,6 @@ cd /root
 # PostGis paikkatietolaajennus
 ## Paikkatietojenkyselyn ja funktioiden käyttö edellyttää PostGIs-laajennuksen asentamista.
 apt-get update
-apt install postgis postgresql11-postgis-2.5
+apt install postgis postgresql-11-postgis-2.5
+
+# Asennus hakemisto

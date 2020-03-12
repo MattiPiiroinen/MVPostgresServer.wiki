@@ -29,8 +29,8 @@ Asetusten hakemista on etc/postgres
 
 ## Yhteydet paikalliseen lähiverkkoon on sallittu lisäämällä "pg.hba.conf" - tiedostoon seuraavat rivit:
 
-Allow local area network connections to all datebases
-host	all all 192.168.222.0/24 md5
+## Allow local area network connections to all datebases
+`host all all 192.168.222.0/24 md5`
 
 
 ## Pääkäyttäjän määrittäminen
